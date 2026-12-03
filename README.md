@@ -1,16 +1,29 @@
-# Trawd AI — Project Prototype Revision
+# Trawd AI | Final Project
 
 Trawd turns a customer’s unstructured home-repair enquiry into a short job brief for independent tradespeople. The customer can answer focused questions and attach an optional photo. The tradesperson reviews stated job details, tentative trades, missing information and follow-ups before deciding what to do.
 
-This is the University of Notre Dame ESTM 60244 prototype revision. Use fictional information.
+Ross Cashin · University of Notre Dame · ESTM 60244
+
+The final submission uses the existing checkpoint prototype. Use fictional information.
+
+## Final project materials
+
+- [Final product requirements](prd-final.md)
+- [Implementation and ethics reflection](implementation-ethics.md)
+- [Checkpoint tests and evidence](docs/testing-evidence.md) and [before-and-after replay](docs/evidence/current/before-after-weekday.json)
+- [Peer feedback and response](docs/feedback-response.md)
+- [Revision and risk response](docs/revision-report.md#concrete-risk-response)
+- [AI-use disclosure](docs/ai-use-disclosure.md)
+
+## Demo Video
+
+[Watch the narrated walkthrough on Google Drive](https://drive.google.com/file/d/1UWcFRTlDJzfqg37upGR-VMFZWPM6vrUF/view?usp=drivesdk)
 
 ## Run the prototype
 
-Open the [public customer enquiry](https://trade-lead-ai.replit.app/customer), type a description or choose a fictional example, answer any relevant questions, then select **Submit enquiry**. The [tradesperson review](https://trade-lead-ai.replit.app/review) displays the brief in the same tab after submission.
+Open the [public customer enquiry](https://trade-lead-ai.replit.app/customer), type a description or choose the fictional **Clear job** tap-replacement example, answer any relevant questions, then select **Submit enquiry**. The [tradesperson review](https://trade-lead-ai.replit.app/review) displays the brief in the same tab after submission.
 
 The browser runs prepared examples and limited, deterministic rules. The intake and review screens are distinct. Photos can be attached for human inspection. The prototype does not perform live language or image inference, diagnose faults, quote, send or accept jobs. The same-tab handoff expires after an hour.
-
-
 
 ## Install and test
 
